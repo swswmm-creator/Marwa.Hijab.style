@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marwa Hijab Style</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial;
+    background:#faf5f7;
+    direction:rtl;
+}
+
+/* HEADER */
+header{
+    background: linear-gradient(135deg,#e8c9d1,#f7eef1);
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:40px;
+    color:#6b2e3b;
+}
+
+header p{
+    font-size:18px;
+    color:#8b5a66;
+}
+
+/* PRODUCTS */
+.container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.product{
+    background:white;
+    border-radius:15px;
+    padding:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.product img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.product h3{
+    margin:10px 0 5px;
+}
+
+.product p{
+    color:#666;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 15px;
+    background:#6b2e3b;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#f1dfe4;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Marwa Hijab Style</h1>
+    <p>أناقة • حشمة • موضة نسائية</p>
+</header>
+
+<div class="container">
+
+    <!-- PRODUCT 1 -->
+    <div class="product">
+        <img src="Hijab1.jpg">
+        <h3>حجاب أنيق</h3>
+        <p>خامة ممتازة وتصميم راقي</p>
+        <a class="btn" href="https://wa.me/201000000000">اطلب الآن</a>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="product">
+        <img src="Hijab2.jpg">
+        <h3>حجاب يومي</h3>
+        <p>مريح وخفيف للاستخدام اليومي</p>
+        <a class="btn" href="https://wa.me/201000000000">اطلب الآن</a>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="product">
+        <img src="Hijab3.jpg">
+        <h3>حجاب شيفون</h3>
+        <p>ستايل عصري وجذاب</p>
+        <a class="btn" href="https://wa.me/201000000000">اطلب الآن</a>
+    </div>
+
+</div>
+
+<footer>
+© 2026 Marwa Hijab Style - جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
